@@ -1,0 +1,81 @@
+AFTERGLOW   /   MUMBAI                                            V1.6
+A playable development build. Unzip the archive before opening Afterglow.
+The universal Mac build is ad hoc signed and has no Apple notarization.
+This game uses no network connection or paid resources.
+
+Start or Garage opens the car and motorcycle categories.
+Click a paint chip, drag to orbit, scroll to zoom. U previews the rider.
+R revs the engine, L toggles the lights, A and D orbit, + and − zoom,
+Z returns to the initial view. Use [ and ] to switch models, X to compare.
+The shoulder buttons cycle models. Use Enter to choose a column.
+Select the current vehicle with Enter. In the city screen, choose
+light and road conditions. Choose a gold start or click the map for
+the nearest playable lane. Check the preview and choose Start Here.
+
+Drag or use WASD to pan. Scroll or use + and − to zoom. Slash opens
+search, P drops a pin, left and right flip heading. R recentres and
+0 shows Mumbai. Grey locations are map references. Find nearest road
+offers a preview before placing the car or bike at another location.
+On a controller use the left stick to pan, bumpers to zoom, X to pin,
+Y to flip, D-pad to browse, A to activate and B to return. Use G or
+click the minimap during play. Resume keeps your current drive intact.
+
+To navigate, press G and pick a place, search a street or drop a pin.
+Choose Guide me or press N to resume driving with turn cues. The map
+shows the remaining route in mint when you reopen it. R recentres.
+Miss a turn and the guide will look for another way. Open G and choose
+End route to cancel. Start Here moves the vehicle to the selected pin.
+On a dead-end street the guide can finish when you first reach the pin.
+Flip the heading to request a particular side for your arrival.
+
+WASD or arrow keys drive. Brake to a stop and hold S to reverse.
+Space operates the handbrake. C cycles views, Q looks back. Drag and
+scroll to explore the chase view. R resets, T turns around, Esc pauses.
+V changes grip, P cycles graphics, H hides the HUD, F changes display,
+M mutes, F3 opens telemetry, B runs a local frame sample.
+1 and 2 jump to coastal starts. 4, 5, 6 and 7 start the original contact,
+braking, kerb and stopping practice activities.
+
+Use the D-pad or left stick for menus. A confirms, B returns, X toggles
+lights and Y revs in the garage. The right stick orbits, triggers zoom.
+Drive with the left stick and triggers. Use A for handbrake, X for camera,
+Y to recover, B to turn around, RB to look behind and Menu to pause.
+
+On motorcycles, use Shift or LB for the front brake and Space or A for
+the rear. S or LT applies both. Holding reverse walks the bike back.
+R or Y returns a fallen bike to the road. Settings includes Bike assists.
+Disable this for less roll damping and no electronic traction or brake
+control. Basic standstill support stays active.
+
+V1.6 includes South Mumbai, the central districts and the western
+and eastern suburbs. There are 34 car starts and 33 motorcycle starts.
+The Sea Link is a car route. Gold roads are playable for your vehicle.
+Try the Kaze 900R from Worli or the Ghat 450 around Powai. For a city
+loop in the Meher ’68 or Tara ’74, start on Marine Drive. Head inland
+at Dinshaw Wachha Road, then follow Jamshedji Tata Road to Veer Nariman
+Road to get back to Marine Drive. The main coast and side streets
+stream as you drive. A warning identifies wrong-way driving or an
+unsupported turn when the matching approach is known. Respect the
+direction of travel while choosing a lane. T works on two-way streets.
+
+Cycle C through chase, low chase, bonnet, wide, cockpit and cinematic
+cameras. The right-hand-drive interiors include moving gauges
+and a live right mirror. Fuel use is an estimate with no progression costs.
+The showroom's acceleration and maximum speeds were sampled on a flat
+simulated runway. Engine and body parameters are fictional estimates.
+The moving vehicles on the launch screen are animated. In free drive,
+local cars, taxis, buses, scooters and auto-rickshaws follow short paths.
+Traffic density caps the extra vehicles at 0, 7, 16 or 28. A second
+fully simulated car runs the coastal encounter. Try Economy, Near and
+Light if needed. Junction timings and traffic are illustrative.
+
+Artist-built landmarks follow approximate mapped positions. Height,
+road shape between map observations, pavement, signs and facade
+details are estimates. Side streets and ramps can be rough. Some
+small roads, entrances and private links are inaccessible. None of
+the geographic or physical models are suitable for real navigation,
+driving practice or safety decisions.
+
+Map data © OpenStreetMap contributors, ODbL 1.0.
+Credits, licences and map provenance are in the Notices directory.
+Input and frame-rate testing on a real Mac are separate from Cloud tests.
