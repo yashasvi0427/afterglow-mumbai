@@ -100,7 +100,7 @@ const rides = [
 (() => {
  const $ = id => document.getElementById(id);
  const imageFor = ride => 'assets/'+(ride.id==='agni'?'cover':ride.id)+'.webp';
- const choices = $('models'), garage=$('showroom');
+ const choices = $('models'), garage=$('showroom'), cinema=$('cinema'), clip=cinema?.querySelector('video');
  const selected = new URLSearchParams(location.search).get('ride');
  let active = 0, nextImage=0, notice;
  function setRide(index,update=true) {
@@ -151,7 +151,7 @@ const rides = [
  $('prev').onclick=()=>setRide(active-1);
  $('next').onclick=()=>setRide(active+1);
  document.addEventListener('keydown',e=>{
-   if (garage.open || e.altKey || e.ctrlKey || e.metaKey || scrollY>=$('top').offsetHeight) return;
+   if (garage.open || cinema?.open || e.altKey || e.ctrlKey || e.metaKey || scrollY>=$('top').offsetHeight) return;
    if(e.key==='ArrowLeft')setRide(active-1);
    if(e.key==='ArrowRight')setRide(active+1);
  });
@@ -168,7 +168,7 @@ const rides = [
    garage.showModal();
    choices.children[active].focus();
  };
- for(const modal of [garage]) {
+ for(const modal of [garage,cinema].filter(Boolean)) {
    modal.querySelector('[data-close]').onclick=()=>modal.close();
    modal.addEventListener('click',e=>{
      if(e.target!==modal)return;
@@ -176,9 +176,17 @@ const rides = [
      if(e.clientX<r.left || e.clientX>r.right || e.clientY<r.top || e.clientY>r.bottom)modal.close();
    });
  }
+ const watch = () => {
+   cinema.showModal();
+   clip.play().catch(()=>{});
+ };
+ if(cinema) {
+   document.querySelector('.watch').onclick=e=>{e.preventDefault();watch();};
+   cinema.addEventListener('close',()=>{clip.pause();if(location.hash==='#trailer')history.replaceState({},'',location.pathname+location.search);});
+ }
  function showHash(){
    if(location.hash==='#credits')$('credits').open=true;
-
+   if(cinema&&location.hash==='#trailer'&&!cinema.open)watch();
  }
  window.addEventListener('hashchange',showHash);
  showHash();

@@ -1,6 +1,6 @@
 # Afterglow · Mumbai
 
-[Play Afterglow in a browser](https://yashasvi0427.github.io/afterglow-mumbai/) · [Desktop downloads](https://github.com/yashasvi0427/afterglow-mumbai/releases/tag/v1.6.0) · [Driver’s guide](notices/driver-guide.txt)
+[Play Afterglow in a browser](https://yashasvi0427.github.io/afterglow-mumbai/) · [Watch the 28-second trailer](https://yashasvi0427.github.io/afterglow-mumbai/#trailer) · [Desktop downloads](https://github.com/yashasvi0427/afterglow-mumbai/releases/tag/v1.6.0) · [Driver’s guide](notices/driver-guide.txt)
 
 Take a classic through Churchgate, ride a motorcycle along Marine Drive, or cross the Bandra–Worli Sea Link in a sports car. All seven cars and five bikes are available from the start.
 

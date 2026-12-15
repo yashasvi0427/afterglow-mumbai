@@ -24,7 +24,7 @@
 <link rel="preload" href="assets/condensed.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="preload" href="assets/cover.webp" as="image">
 <link rel="stylesheet" href="coast.css">
-<script defer src="coast.js"></script>
+<script defer src="coast.js?v=16-film1"></script>
 </head>
 <body>
 <svg aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg">
@@ -56,7 +56,7 @@
  <div class="actions">
  <div class="buttons">
  <a class="primary" id="drive" data-play href="play/?ride=agni">Play free <svg><use href="#arrow"/></svg></a>
- <a class="offline watch" href="#download"><svg><use href="#down"/></svg>Download</a>
+ <a class="watch" href="assets/afterglow.mp4"><svg><use href="#play"/></svg>Watch trailer</a>
  </div>
  <span class="support">Browser play &nbsp;·&nbsp; 104 MB &nbsp;·&nbsp; <a href="play/">Open game menu</a></span>
  </div>
@@ -105,5 +105,6 @@
 </div>
 </main>
 <dialog id="showroom" aria-labelledby="showroom-title"><div class="dialoghead"><h2 id="showroom-title">Choose your ride</h2><button aria-label="Close garage" data-close><svg><use href="#close"/></svg></button></div><div id="models"></div></dialog>
+<dialog id="cinema" aria-label="Afterglow trailer"><button aria-label="Close trailer" data-close><svg><use href="#close"/></svg></button><video preload="none" playsinline controls poster="assets/card.jpg" aria-label="Afterglow Mumbai gameplay trailer"><source src="assets/afterglow.mp4" type="video/mp4"><track label="English" kind="captions" srclang="en" src="assets/trailer.vtt"></video></dialog>
 <div id="notice" role="status" aria-live="polite" hidden></div>
 </body></html>
