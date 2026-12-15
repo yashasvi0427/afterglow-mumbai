@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#08131f">
+<title>Play Afterglow · Mumbai</title>
+<meta name="description" content="Drive Mumbai at sunset. Pick a car or bike and choose where to start.">
+<link rel="icon" href="../assets/afterglow.svg">
+<link rel="canonical" href="https://yashasvi0427.github.io/afterglow-mumbai/play/">
+<meta property="og:image" content="https://yashasvi0427.github.io/afterglow-mumbai/assets/card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="drive.css">
+<script defer src="engine.js"></script>
+<script defer src="drive.js"></script>
+</head>
+<body>
+<main id="app">
+<canvas id="game" width="1280" height="720" tabindex="0" aria-label="Afterglow driving game">Use a WebGL 2 browser or download Afterglow.</canvas>
+<section id="load" aria-live="polite">
+ <a class="go" href="../">←&nbsp; Back to Afterglow</a>
+ <div id="loadbox">
+ <p class="kicker">Mumbai &nbsp; / &nbsp; Free drive</p>
+ <h1>AFTERGLOW</h1>
+ <div class="status"><span id="state">Connecting…</span><span id="amount"></span></div>
+ <progress id="route" max="100" aria-label="Game loading progress"></progress>
+ <p id="hint">Use the arrow keys or WASD to drive. Press C to change camera and Esc to pause.</p>
+ <div id="fallback" hidden><button id="retry">Try again</button><a href="../#download">Download the game</a></div>
+ </div>
+ <small>Map data © OpenStreetMap contributors &nbsp; · &nbsp; <a href="../#credits">Credits</a></small>
+ <noscript>Please enable JavaScript or <a href="../#download">download Afterglow</a>.</noscript>
+</section>
+<div id="rotate" hidden><svg viewBox="0 0 64 64" width="52" aria-hidden="true"><g stroke="currentColor" fill="none" stroke-width="3"><rect x="7" y="17" width="50" height="30" rx="5" transform="rotate(33 32 32)"/><path d="M33 4A28 28 0 0 1 60 30l-7-7m7 7 3-10M31 60A28 28 0 0 1 4 34l7 7m-7-7-3 10"/></g></svg><p>Turn your phone sideways to drive.</p><button id="portrait">Continue in portrait</button><a href="../">Back to Afterglow</a></div>
+<nav id="tools" aria-label="Player controls" hidden><a href="../" aria-label="Home" title="Back to Afterglow">←</a><button id="help" aria-label="Controls" title="Controls">?</button><button id="full" title="Toggle fullscreen" aria-label="Toggle fullscreen"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3H9M15 3H21V9M3 15V21H9M15 21H21V15" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></nav>
+<div id="pad" hidden>
+ <div class="side left"><button data-code="ArrowLeft" aria-label="Steer left"><svg width="29" height="29" viewBox="0 0 32 32" aria-hidden="true"><path d="M20 6 10 16l10 10" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/></svg></button><button data-code="ArrowRight" aria-label="Steer right"><svg width="29" height="29" viewBox="0 0 32 32" aria-hidden="true"><path d="m12 6 10 10-10 10" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/></svg></button></div>
+ <div class="side right"><button data-code="ArrowDown" class="stop" aria-label="Brake and reverse">Brake</button><button class="goPedal" data-code="ArrowUp" aria-label="Accelerate">Go</button></div>
+ <div class="row"><button data-code="Escape" aria-label="Pause">Ⅱ</button><button data-code="KeyC" aria-label="Change camera">Cam</button><button data-code="KeyR" aria-label="Recover">Reset</button><button data-code="KeyG" aria-label="Open map">Map</button></div>
+</div>
+<dialog id="keys" aria-labelledby="keys-title"><button id="close" aria-label="Close controls">×</button><h2 id="keys-title">Controls</h2>
+<p>Choose Start → Cars or Motorcycles → Select vehicle → Choose a start → Start here. Enter confirms each choice.</p>
+<dl><dt>WASD / arrows</dt><dd>Drive and steer</dd><dt>S / ↓</dt><dd>Brake, hold to reverse</dd><dt>Space</dt><dd>Handbrake / bike rear brake</dd><dt>Shift</dt><dd>Bike front brake</dd><dt>C / Q</dt><dd>Camera / look back</dd><dt>G / N</dt><dd>Map / guide to pin</dd><dt>R / T</dt><dd>Reset / turn around</dd><dt>P / M</dt><dd>Graphics / mute</dd><dt>Esc</dt><dd>Pause or back</dd></dl>
+<p>On a phone, turn sideways and tap through the menus. Driving buttons appear once you are on the road.</p>
+<button id="touch">Show touch controls</button><a href="../#download">Desktop builds</a></dialog>
+</main>
+</body></html>

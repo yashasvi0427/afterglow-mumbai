@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a1220">
+<title>Afterglow · Drive Mumbai at sunset</title>
+<meta name="description" content="Drive Mumbai at sunset. Pick from seven cars and five motorcycles, then set off along Marine Drive. Play free in your browser or download Afterglow.">
+<link rel="canonical" href="https://yashasvi0427.github.io/afterglow-mumbai/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yashasvi0427.github.io/afterglow-mumbai/">
+<meta property="og:title" content="Afterglow · Drive Mumbai at sunset">
+<meta property="og:description" content="Seven cars, five motorcycles and the Mumbai waterfront. Pick your ride and play for free.">
+<meta property="og:image" content="https://yashasvi0427.github.io/afterglow-mumbai/assets/card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Agni V8 on Marine Drive under a golden Mumbai sunset. Captured in Afterglow.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Afterglow · Drive Mumbai at sunset">
+<meta name="twitter:description" content="Choose your ride and play for free in your browser.">
+<meta name="twitter:image" content="https://yashasvi0427.github.io/afterglow-mumbai/assets/card.jpg">
+<meta name="twitter:image:alt" content="A lime green Agni V8 under the palms on Mumbai’s Marine Drive at sunset.">
+<link rel="icon" href="assets/afterglow.svg" type="image/svg+xml">
+<link rel="preload" href="assets/condensed.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/cover.webp" as="image">
+<link rel="stylesheet" href="coast.css">
+<script defer src="coast.js"></script>
+</head>
+<body>
+<svg aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19M13 4l8 8-8 8"/></symbol>
+ <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v14M6 10l6 6 6-6M3 16v5h18v-5"/></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><path d="M5 3l15 9-15 9Z" stroke="currentColor" stroke-linejoin="round" fill="currentColor"/></symbol>
+ <symbol id="share" viewBox="0 0 24 24"><path d="M12 15V2m-5 5 5-5 5 5M5 10H3v11h18V10h-2"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="M4 4l16 16m0-16L4 20"/></symbol>
+ <symbol id="grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol>
+ <symbol id="sun" viewBox="0 0 56 52"><clipPath id="disc"><circle cx="28" cy="26" r="25"/></clipPath><linearGradient id="light" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#ffdb8d"/><stop stop-color="#ff6646" offset="1"/></linearGradient><path clip-path="url(#disc)" stroke="none" fill="url(#light)" d="M2 0h52v12H2z M2 14h52v5H2z M2 21h52v5H2z M2 28h52v4H2z M2 34h52v4H2z M2 40h52v3H2z M2 45h52v2H2z M2 49h52v2H2z"/></symbol>
+</svg>
+<main>
+<section class="hero" id="top" aria-labelledby="name">
+ <div class="scene"><img id="shot" src="assets/cover.webp" alt="The Agni V8 on Marine Drive at sunset" width="1920" height="1080" fetchpriority="high"></div>
+ <header>
+ <a class="brand" href="#top" aria-label="Afterglow home"><svg><use href="#sun"/></svg><span>MUMBAI<small>INDIA</small></span></a>
+ <nav aria-label="Main">
+ <button class="viewGarage">Garage</button>
+ <a href="#download">Download</a>
+ <a class="controlLink" href="#controls">Controls</a>
+ <button id="share" title="Share game"><svg><use href="#share"/></svg><span>Share</span></button>
+ </nav>
+ </header>
+ <div class="intro">
+ <div class="tag">OPEN-WORLD DRIVING</div>
+ <h1 id="name">AFTERGLOW</h1>
+ <p>Seven cars. Five bikes. Take the long way home along Mumbai’s waterfront.</p>
+ </div>
+ <div class="actions">
+ <div class="buttons">
+ <a class="primary" id="drive" data-play href="play/?ride=agni">Play free <svg><use href="#arrow"/></svg></a>
+ <a class="offline watch" href="#download"><svg><use href="#down"/></svg>Download</a>
+ </div>
+ <span class="support">Browser play &nbsp;·&nbsp; 104 MB &nbsp;·&nbsp; <a href="play/">Open game menu</a></span>
+ </div>
+ <div class="rack" id="garage">
+ <div class="selector">
+  <button id="prev" aria-label="Previous vehicle"><svg><use href="#arrow"/></svg></button>
+  <div class="selection" aria-live="polite"><span class="caption"><span id="position">01</span> / 12 &nbsp; <span id="shape">MID-ENGINE SUPERCAR</span></span><h2 id="model">Agni V8</h2></div>
+  <button id="next" aria-label="Next vehicle"><svg><use href="#arrow"/></svg></button>
+ </div>
+ <div class="specs" aria-label="In-game performance"><div><span id="power">596 hp</span><small>Power</small></div><div><span id="sprint">3.0 s</span><small>0–100 km/h</small></div><div><span id="speed">314 km/h</span><small>Top speed</small></div></div>
+ <button class="viewGarage all"><svg><use href="#grid"/></svg> All rides</button>
+ </div>
+</section>
+<div class="below">
+ <section id="download" aria-labelledby="download-title">
+ <div class="tag">DESKTOP &nbsp; / &nbsp; V1.6</div>
+ <h2 id="download-title">Download Afterglow</h2>
+ <p>Play offline with a keyboard or controller. Choose a build and unzip the folder before opening the game.</p>
+ <div class="downloads">
+ <a data-os="mac" href="https://github.com/yashasvi0427/afterglow-mumbai/releases/download/v1.6.0/Afterglow-1.6-Mac.zip"><span>macOS<small>Apple silicon &amp; Intel &nbsp; · &nbsp; 155 MB</small></span><svg><use href="#down"/></svg></a>
+ <a data-os="windows" href="https://github.com/yashasvi0427/afterglow-mumbai/releases/download/v1.6.0/Afterglow-1.6-Windows-x64.zip"><span>Windows<small>x64 &nbsp; · &nbsp; 132 MB</small></span><svg><use href="#down"/></svg></a>
+ <a data-os="linux" href="https://github.com/yashasvi0427/afterglow-mumbai/releases/download/v1.6.0/Afterglow-1.6-Linux-x64.zip"><span>Linux<small>x86-64 &nbsp; · &nbsp; 123 MB</small></span><svg><use href="#down"/></svg></a>
+ </div>
+ <p class="note">These are development builds. macOS may block the unnotarized app, and Windows may warn about the unsigned executable. <a href="play/">Play in your browser</a> if you prefer.</p>
+ </section>
+ <section id="controls" aria-labelledby="guide-title">
+ <div class="tag">DRIVER’S GUIDE</div>
+ <h2 id="guide-title">On the road</h2>
+ <div class="guide">
+ <div><h3>First drive</h3>
+ <p>Choose a ride above and press Play free to start on Marine Drive. In the <a href="play/">game menu</a>, you can change the paint, pick a starting point or switch to daylight.</p>
+ <p>In a car, try the Bandra–Worli Sea Link. For a bike ride, start at Churchgate or head for Powai. The bridge is reserved for cars.</p>
+ <a class="textlink" href="notices/driver-guide.txt">All controls <svg><use href="#arrow"/></svg></a>
+ </div>
+ <dl><dt>Drive and steer</dt><dd>W A S D &nbsp; / &nbsp; Arrows</dd><dt>Brake, hold to reverse</dt><dd>S &nbsp; / &nbsp; ↓</dd><dt>Handbrake</dt><dd>Space</dd><dt>Bike front / rear brake</dt><dd>Shift &nbsp; / &nbsp; Space</dd><dt>Camera / look back</dt><dd>C &nbsp; / &nbsp; Q</dd><dt>Map / route to pin</dt><dd>G &nbsp; / &nbsp; N</dd><dt>Reset / pause</dt><dd>R &nbsp; / &nbsp; Esc</dd></dl>
+ </div>
+ <details><summary>Can I play on my phone?</summary><p>Touch controls are experimental. Use landscape mode and a recent browser with WebGL 2. If the game won’t load in the X app, open the link in your phone’s browser. A desktop with hardware acceleration is recommended.</p></details>
+ <details><summary>How can I improve performance?</summary><p>Try Economy graphics, Near draw distance and Light traffic in Settings. If you still see stutters, use the downloadable build. Loading time depends on your connection and device.</p></details>
+ <details id="credits"><summary>Credits, map data and licences</summary>
+ <p>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, from the Geofabrik Western Zone extract of 13 December 2026. <a href="https://github.com/yashasvi0427/afterglow-mumbai/releases/download/v1.6.0/Afterglow-1.6-Map-Data.zip">Download the adapted database</a> under <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>.</p>
+ <p>The road network uses mapped data with artistic approximations. Vehicles, performance and traffic are simulated. The game is for entertainment only.</p>
+ <p>Godot 4.7.2 · <a href="notices/GODOT-LICENSE.txt">MIT licence</a> · <a href="notices/GODOT-COPYRIGHT.txt">Third-party notices</a><br>Type under the SIL Open Font License · <a href="notices/barlow-OFL.txt">Barlow</a> · <a href="notices/barlowcondensed-OFL.txt">Barlow Condensed</a> · <a href="notices/notosansdevanagari-OFL.txt">Noto Sans Devanagari</a></p>
+ </details>
+ </section>
+ <footer><a class="brand" href="#top"><svg><use href="#sun"/></svg>AFTERGLOW</a><small>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></small><a href="https://github.com/yashasvi0427/afterglow-mumbai/releases/tag/v1.6.0">Release files</a></footer>
+</div>
+</main>
+<dialog id="showroom" aria-labelledby="showroom-title"><div class="dialoghead"><h2 id="showroom-title">Choose your ride</h2><button aria-label="Close garage" data-close><svg><use href="#close"/></svg></button></div><div id="models"></div></dialog>
+<div id="notice" role="status" aria-live="polite" hidden></div>
+</body></html>
